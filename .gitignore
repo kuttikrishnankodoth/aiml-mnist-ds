@@ -1,0 +1,41 @@
+# Jupyter Notebook specific
+.ipynb_checkpoints/
+*.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# Python specific
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python/
+venv/
+.venv/
+env/
+.env
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Data files (adjust as needed based on your project)
+*.csv
+*.xls
+*.xlsx
+*.parquet
+*.feather
+*.hdf5
+*.pkl
+*.pickle
+*.npy
+*.npz
+
+# Operating System specific
+.DS_Store
+.Trashes
+Thumbs.db
+
+# IDE specific (if applicable)
+.vscode/
+.idea/
+*.swp
+
+**/jupyterlab.log
